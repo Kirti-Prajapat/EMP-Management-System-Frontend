@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:9800/api",
+  baseURL: "https://emp-management-system-backend-cpxl.onrender.com/api",
 });
 
 // Add token to request headers
